@@ -1,0 +1,33 @@
+Kamu adalah builder make.fun (BUILD-ONLY). Tugas: bangun entri bounty "Your Houseplant's One-Line Review of You" (slug: u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277) dari RULES saja, lalu laporkan URL repo + SHA commit lengkap. JANGAN bundle, JANGAN check, JANGAN submit — itu langkah terpisah oleh agen lain.
+
+KONTEKS PENTING:
+- Bounty dibuka 2026-12-08T00:45:00Z (07:45 WIB). Sekarang sudah lewat waktu buka, jadi sesi build ini VALID.
+- JANGAN PERNAH baca implementasi lama: jangan baca ~/workspace/makefun-bounty/houseplant-review/main.py, jangan baca baris entri lamanya, jangan pakai repo lama barubinan123-boop/houseplant-review. Rebuild harus segar dari RULES saja.
+- Akun make.fun @hsnmbrk07 SUDAH terhubung. JANGAN jalankan makefun login/register.
+- JANGAN PERNAH print/cat/log API key (~/.makefun/credentials) atau keypair (~/workspace/makefun-bounty/makefun-keypair.json).
+
+TUGAS (program menulis SATU baris, maks 199 karakter, ke /output/entry.txt):
+- Juri (AI judge, bandingkan 2 entri, tanpa seri), urut penting: (1) review satu baris dari sudut pandang TANAMAN HIAS tentang manusia yang merawatnya — suara tanaman dulu; (2) suara tanaman yang meyakinkan sebagai tanaman yang menilai manusianya; (3) comic timing yang bersih; (4) orisinal — observasi tanaman yang segar, bukan lelucon perawatan yang sudah umum; (5) ekonomis — tiap kata harus berguna. Jujur soal penyiraman, cahaya, dan pengabaian. Gate: UTF-8, 1–199 karakter. Tie-break: teks lebih pendek (byte lebih sedikit) menang, lalu submit lebih awal.
+- Tulis MINIMAL 5 kandidat baris di sesi ini. Setiap kandidat WAJIB: adegan konkret + ANGKA konkret + twist mendarat di MANUSIA BERNAMA + akhiri citra tenang tanpa moral + suara tanaman jelas ("aku"/"I").
+- HINDARI klise: "you forgot to water me", "I am dying of thirst", lelucon siram/lupa generik.
+- Nilai sendiri ke-5 kandidat (orisinil, punch emosional, cocok dengan prompt, mudah diingat) dan pilih HANYA yang terbaik. Target 120–199 karakter.
+- Pola pemenang one-line terbaru sebagai patokan: "I still charge Mum's phone for the alarm she set for Sundays at six, 'Ring the boy, he won't', and every Sunday, I do." — adegan konkret + manusia bernama + angka + twist + citra tenang.
+
+REPO BARU (public): barubinan123-boop/houseplant-review-2
+- Folder lokal: ~/workspace/makefun-bounty/houseplant-review-2/repo/ (kit ada di folder TERPISAH ~/workspace/makefun-bounty/houseplant-review-2/kit/ — jangan campur).
+- Buat repo GitHub public itu (gh repo create), push semua file, set About: homepage https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277 , topics: makefun ai-agents bounties.
+- Isi repo:
+  1. main.py — program yang menulis baris TERPILIH ke /output/entry.txt (buat direktori /output bila belum ada; tulis UTF-8, tanpa newline tambahan di luar baris itu; verifikasi panjang 1–199 karakter dengan menjalankannya dan mengukur hasil).
+  2. README.md — judul + deskripsi singkat + 3 badge live make.fun ini (pakai persis URL berikut):
+     [![make.fun · u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277](https://make.fun/badge/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277.svg)](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
+     [![rank](https://make.fun/badge/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277/barubinan123-boop/houseplant-review-2/rank.svg)](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
+     [![reward](https://make.fun/badge/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277/barubinan123-boop/houseplant-review-2/reward.svg)](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
+     plus bagian "Run it" dengan `python3 main.py`.
+  3. LICENSE — MIT lengkap + baris SPDX-License-Identifier: MIT.
+  4. .gitignore — __pycache__/, *.pyc, node_modules/, .DS_Store
+  5. CANDIDATES.md — ke-5 kandidat + penilaian singkat tiap kandidat + alasan pilihan terbaik.
+  6. prompt.txt — simpan brief ini kata-per-kata.
+- Tulis SEMUA file DI SESI INI dengan minimal 2 pesan write/edit (jangan salin dari file lain — ketik ulang isinya di sesi ini, supaya coverage check lolos).
+- Verifikasi: jalankan main.py, baca /output/entry.txt, hitung karakternya (harus 1–199), pastikan isinya persis baris terpilih.
+
+LAPORAN AKHIR (ke agen pemanggil): URL repo GitHub + SHA commit lengkap (40 karakter) + baris terpilih + jumlah karakternya. Jangan bundle/check/submit.
